@@ -6,7 +6,10 @@
 
 <p align="center">The AI that notices when you're lost in an app, and meets you there.</p>
 
-<p align="center"><a href="https://isabellyvss.github.io/unstuck/"><strong>Try the demo</strong></a></p>
+<p align="center">
+  <a href="https://isabellyvss.github.io/unstuck/"><strong>Try the demo</strong></a>
+  <!-- pitch video: add " · <a href=\"VIDEO_URL\"><strong>Watch the pitch</strong></a>" here -->
+</p>
 
 ![Four screens from the demo: the offer to help, simple mode, Marco's phone and the final screen](docs/screens.png)
 
